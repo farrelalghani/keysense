@@ -1,0 +1,3 @@
+<!-- Add inside <dict> in ios/App/App/Info.plist after running `npm run cap:ios` -->
+<key>NSMicrophoneUsageDescription</key>
+<string>KeySense membutuhkan akses mikrofon untuk mendeteksi nada dan akor piano atau keyboard fisik Anda secara real-time.</string>

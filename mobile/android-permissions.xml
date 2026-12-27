@@ -1,0 +1,4 @@
+<!-- Add inside <manifest> in android/app/src/main/AndroidManifest.xml after running `npm run cap:android` -->
+<uses-permission android:name="android.permission.RECORD_AUDIO" />
+<uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+<uses-feature android:name="android.hardware.microphone" android:required="true" />
