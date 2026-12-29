@@ -77,6 +77,360 @@ function createSong(
 export const SONGS: Song[] = [
   createSong(
     {
+      id: 'hati-hati-di-jalan-tulus',
+      title: 'Hati-Hati di Jalan',
+      artist: 'Tulus',
+      difficulty: 'beginner',
+      genre: 'Indonesian Pop',
+      keySignature: 'C Major',
+      bpm: 80,
+      description:
+        'Reff ikonik Tulus ("Kukira kita akan bersama...") di kunci C Mayor (hanya 1 oktaf C4–C5, seluruhnya tuts putih).',
+    },
+    [
+      // "Ku-ki-ra ki-ta a-kan ber-sa-ma"
+      { notes: 'E4', dur: 0.75 },
+      { notes: 'G4', dur: 0.75 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'C5', dur: 1 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'E4', dur: 1 },
+      { notes: 'E4', dur: 1.5 },
+
+      // "Be-gi-tu ba-nyak yang sa-ma"
+      { notes: 'D4', dur: 0.75 },
+      { notes: 'B4', dur: 0.75 },
+      { notes: 'C5', dur: 1 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'C4', dur: 1 },
+      { notes: 'C4', dur: 1.5 },
+
+      // "La-tar-mu dan la-tar-ku"
+      { notes: 'C4', dur: 0.75 },
+      { notes: 'D4', dur: 0.75 },
+      { notes: 'E4', dur: 1 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'D4', dur: 1 },
+      { notes: 'D4', dur: 2 },
+
+      // "Ku-ki-ra tak-kan a-da ken-da-la"
+      { notes: 'E4', dur: 0.75 },
+      { notes: 'G4', dur: 0.75 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'C5', dur: 1 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'E4', dur: 1 },
+      { notes: 'E4', dur: 1.5 },
+
+      // "Ku-ki-ra i-ni 'kan mu-dah"
+      { notes: 'D4', dur: 0.75 },
+      { notes: 'B4', dur: 0.75 },
+      { notes: 'C5', dur: 1 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'C4', dur: 1 },
+      { notes: 'C4', dur: 1.5 },
+
+      // "Kau a-ku ja-di ki-ta"
+      { notes: 'C4', dur: 0.5 },
+      { notes: 'C4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'E4', dur: 1 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'D4', dur: 1 },
+      { notes: 'C4', dur: 3 },
+    ]
+  ),
+
+  createSong(
+    {
+      id: 'komang-raim-laode',
+      title: 'Komang',
+      artist: 'Raim Laode',
+      difficulty: 'beginner',
+      genre: 'Indonesian Pop',
+      keySignature: 'C Major',
+      bpm: 84,
+      description:
+        'Bagian Reff & Bridge paling populer ("Sebab kau terlalu indah dari sekedar kata...") — halus tanpa tuts hitam di rentang G4–E5.',
+    },
+    [
+      // "Se-bab kau ter-la-lu in-dah"
+      { notes: 'B4', dur: 0.75 },
+      { notes: 'A4', dur: 0.75 },
+      { notes: 'G4', dur: 0.75 },
+      { notes: 'G4', dur: 0.75 },
+      { notes: 'A4', dur: 0.75 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'D5', dur: 1 },
+      { notes: 'C5', dur: 1.25 },
+
+      // "da-ri se-ke-dar ka-ta"
+      { notes: 'D5', dur: 0.75 },
+      { notes: 'D5', dur: 0.75 },
+      { notes: 'G4', dur: 0.75 },
+      { notes: 'E5', dur: 1 },
+      { notes: 'D5', dur: 0.75 },
+      { notes: 'D5', dur: 1 },
+      { notes: 'G4', dur: 1.5 },
+
+      // "Du-ni-a ber-hen-ti se-je-nak"
+      { notes: 'B4', dur: 0.75 },
+      { notes: 'A4', dur: 0.75 },
+      { notes: 'G4', dur: 0.75 },
+      { notes: 'G4', dur: 0.75 },
+      { notes: 'A4', dur: 0.75 },
+      { notes: 'B4', dur: 0.75 },
+      { notes: 'C5', dur: 1 },
+      { notes: 'B4', dur: 0.75 },
+      { notes: 'A4', dur: 1.25 },
+
+      // "me-nik-ma-ti in-dah-mu"
+      { notes: 'A4', dur: 0.75 },
+      { notes: 'G4', dur: 0.75 },
+      { notes: 'A4', dur: 0.75 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'A4', dur: 0.75 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'A4', dur: 2 },
+
+      // "Se-der-ha-na ter-ta-wa-mu su-dah cu-kup"
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'C5', dur: 0.75 },
+      { notes: 'D5', dur: 1 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'C5', dur: 0.75 },
+      { notes: 'D5', dur: 1 },
+      { notes: 'E5', dur: 1 },
+      { notes: 'D5', dur: 1 },
+      { notes: 'B4', dur: 1.5 },
+
+      // "Leng-ka-pi sem-pur-na-nya hi-dup ber-sa-ma-mu"
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'C5', dur: 0.5 },
+      { notes: 'D5', dur: 0.75 },
+      { notes: 'E5', dur: 0.75 },
+      { notes: 'D5', dur: 0.75 },
+      { notes: 'E5', dur: 0.75 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'A4', dur: 0.75 },
+      { notes: 'G4', dur: 0.75 },
+      { notes: 'D5', dur: 1 },
+      { notes: 'C5', dur: 2.5 },
+    ]
+  ),
+
+  createSong(
+    {
+      id: 'river-flows-in-you',
+      title: 'River Flows in You',
+      artist: 'Yiruma',
+      difficulty: 'intermediate',
+      genre: 'Modern Classical',
+      keySignature: 'A Major',
+      bpm: 76,
+      description:
+        'Tema utama piano modern paling populer karya Yiruma di kunci A Mayor (memperkenalkan tuts hitam C#, F#, dan G#).',
+    },
+    [
+      // Part 1: A - G# - A - G# - A - E - A - D
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'D4', dur: 2 },
+
+      // Part 2: A3 - C#4 - A4 - G#4 - A4 - E4 - A4 - C#4
+      { notes: 'A3', dur: 0.5 },
+      { notes: 'C#4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'C#4', dur: 2 },
+
+      // Part 3: A - G# - A - G# - A - E - A - D
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'D4', dur: 1.5 },
+
+      // Part 4: C#5 - B4 - A4 - B4 - C#5 - B4
+      { notes: 'C#5', dur: 0.5 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'C#5', dur: 1 },
+      { notes: 'B4', dur: 1.5 },
+
+      // Flowing phrase: A - G# - A - E - A - G# - A - D -> C#5 - B4 - A4 - G#4 - A4
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'D4', dur: 1.5 },
+      { notes: 'C#5', dur: 0.5 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'C#5', dur: 0.75 },
+      { notes: 'E5', dur: 0.75 },
+      { notes: 'D5', dur: 0.75 },
+      { notes: 'C#5', dur: 0.75 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'A4', dur: 3 },
+    ]
+  ),
+
+  createSong(
+    {
+      id: 'perfect-ed-sheeran',
+      title: 'Perfect',
+      artist: 'Ed Sheeran',
+      difficulty: 'beginner',
+      genre: 'Classic & Pop',
+      keySignature: 'G Major',
+      bpm: 95,
+      description:
+        'Balada romantis Ed Sheeran di kunci G Mayor (D4–D5) — dari "I found a love for me" hingga "Baby, I\'m dancing in the dark".',
+    },
+    [
+      // "I found a love for me"
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'G4', dur: 1.5 },
+      { notes: 'G4', dur: 2 },
+
+      // "Oh darling, just dive right in and follow my lead"
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G4', dur: 2 },
+
+      // "Well, I found a girl, beautiful and sweet"
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'D5', dur: 1 },
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'G4', dur: 2 },
+
+      // Chorus: "Baby, I'm dancing in the dark, with you between my arms"
+      { notes: 'B4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'A4', dur: 1 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G4', dur: 1.5 },
+
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'E4', dur: 0.5 },
+      { notes: 'D4', dur: 2 },
+
+      // "Barefoot on the grass, you look perfect tonight"
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'G4', dur: 1.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'A4', dur: 0.5 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'A4', dur: 1 },
+      { notes: 'G4', dur: 3 },
+    ]
+  ),
+
+  createSong(
+    {
+      id: 'all-of-me-john-legend',
+      title: 'All of Me',
+      artist: 'John Legend',
+      difficulty: 'intermediate',
+      genre: 'Pop & Chords',
+      keySignature: 'C Major',
+      bpm: 68,
+      hasChords: true,
+      description:
+        'Akor piano balada legendaris (Am – F – C – G & Reff C – Am – Dm – G) dengan voicing rapat yang sangat nyaman di keyboard.',
+    },
+    [
+      // Verse: Am - F - C - G (x2)
+      { notes: ['A3', 'C4', 'E4'], dur: 2, hand: 'left', chordLabel: 'A Minor' },
+      { notes: ['A3', 'C4', 'F4'], dur: 2, hand: 'left', chordLabel: 'F Major' },
+      { notes: ['G3', 'C4', 'E4'], dur: 2, hand: 'left', chordLabel: 'C Major' },
+      { notes: ['G3', 'B3', 'D4'], dur: 2, hand: 'left', chordLabel: 'G Major' },
+      { notes: ['A3', 'C4', 'E4'], dur: 2, hand: 'left', chordLabel: 'A Minor' },
+      { notes: ['A3', 'C4', 'F4'], dur: 2, hand: 'left', chordLabel: 'F Major' },
+      { notes: ['G3', 'C4', 'E4'], dur: 2, hand: 'left', chordLabel: 'C Major' },
+      { notes: ['G3', 'B3', 'D4'], dur: 2, hand: 'left', chordLabel: 'G Major' },
+
+      // Pre-Chorus: Dm - C - G - Dm - F - G
+      { notes: ['A3', 'D4', 'F4'], dur: 2, hand: 'left', chordLabel: 'D Minor' },
+      { notes: ['G3', 'C4', 'E4'], dur: 2, hand: 'left', chordLabel: 'C Major' },
+      { notes: ['G3', 'B3', 'D4'], dur: 2, hand: 'left', chordLabel: 'G Major' },
+      { notes: ['A3', 'D4', 'F4'], dur: 2, hand: 'left', chordLabel: 'D Minor' },
+      { notes: ['A3', 'C4', 'F4'], dur: 2, hand: 'left', chordLabel: 'F Major' },
+      { notes: ['G3', 'B3', 'D4'], dur: 2, hand: 'left', chordLabel: 'G Major' },
+
+      // Chorus: "'Cause all of me, loves all of you" (C - Am - Dm - G x2 -> C)
+      { notes: ['G3', 'C4', 'E4'], dur: 2, hand: 'left', chordLabel: 'C Major' },
+      { notes: ['A3', 'C4', 'E4'], dur: 2, hand: 'left', chordLabel: 'A Minor' },
+      { notes: ['A3', 'D4', 'F4'], dur: 2, hand: 'left', chordLabel: 'D Minor' },
+      { notes: ['G3', 'B3', 'D4'], dur: 2, hand: 'left', chordLabel: 'G Major' },
+      { notes: ['G3', 'C4', 'E4'], dur: 2, hand: 'left', chordLabel: 'C Major' },
+      { notes: ['A3', 'C4', 'E4'], dur: 2, hand: 'left', chordLabel: 'A Minor' },
+      { notes: ['A3', 'D4', 'F4'], dur: 2, hand: 'left', chordLabel: 'D Minor' },
+      { notes: ['G3', 'B3', 'D4'], dur: 2, hand: 'left', chordLabel: 'G Major' },
+      { notes: ['G3', 'C4', 'E4'], dur: 4, hand: 'left', chordLabel: 'C Major' },
+    ]
+  ),
+
+  createSong(
+    {
       id: 'cant-help-falling-in-love',
       title: "Can't Help Falling in Love",
       artist: 'Elvis Presley',
