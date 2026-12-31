@@ -77,6 +77,114 @@ function createSong(
 export const SONGS: Song[] = [
   createSong(
     {
+      id: 'bohemian-rhapsody-queen',
+      title: 'Bohemian Rhapsody (Ballad)',
+      artist: 'Queen',
+      difficulty: 'intermediate',
+      genre: 'Classic Rock',
+      keySignature: 'Bb Major',
+      bpm: 72,
+      description:
+        'Bagian balada ikonik Freddie Mercury di kunci asli Bb Mayor (A#3–B4, halus tanpa lompatan ekstrem) — dari "Mama, just killed a man" hingga "Carry on, carry on".',
+    },
+    [
+      // "Ma-ma, just killed a man"
+      { notes: 'D4', dur: 1.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'D#4', dur: 0.5 },
+      { notes: 'F4', dur: 1 },
+      { notes: 'D#4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'C4', dur: 1.5 },
+
+      // "Put a gun a-gainst his head"
+      { notes: 'C4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'D#4', dur: 0.5 },
+      { notes: 'F4', dur: 1 },
+      { notes: 'D#4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'C4', dur: 1.5 },
+
+      // "Pulled my trig-ger, now he's dead"
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'F4', dur: 0.5 },
+      { notes: 'A4', dur: 1 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'G4', dur: 1.5 },
+
+      // "Ma-ma, life had just be-gun"
+      { notes: 'G4', dur: 1.5 },
+      { notes: 'A#4', dur: 0.5 },
+      { notes: 'A#4', dur: 0.5 },
+      { notes: 'A#4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'A#4', dur: 1.5 },
+
+      // "But now I've gone and thrown it all a-way"
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'F4', dur: 0.5 },
+      { notes: 'D#4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'C4', dur: 1 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'F4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'G4', dur: 2 },
+
+      // "Ma-ma, ooo-ooo-ooh..."
+      { notes: 'G4', dur: 1.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'G#4', dur: 1 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'F4', dur: 0.5 },
+      { notes: 'D#4', dur: 1.5 },
+
+      // "Did-n't mean to make you cry"
+      { notes: 'A#4', dur: 0.5 },
+      { notes: 'A#4', dur: 0.5 },
+      { notes: 'F4', dur: 0.5 },
+      { notes: 'F4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'G4', dur: 1.5 },
+
+      // "If I'm not back a-gain this time to-mor-row"
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'A#4', dur: 0.5 },
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'F4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'A#4', dur: 0.5 },
+      { notes: 'F4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'D#4', dur: 1.5 },
+
+      // "Car-ry on, car-ry on, as if no-thing real-ly mat-ters"
+      { notes: 'A#4', dur: 0.5 },
+      { notes: 'A#4', dur: 0.5 },
+      { notes: 'B4', dur: 1 },
+      { notes: 'A#4', dur: 0.5 },
+      { notes: 'G#4', dur: 0.5 },
+      { notes: 'G4', dur: 1 },
+      { notes: 'F4', dur: 0.5 },
+      { notes: 'D#4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'C4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'D#4', dur: 0.5 },
+      { notes: 'D4', dur: 1 },
+      { notes: 'A#3', dur: 3 },
+    ]
+  ),
+
+  createSong(
+    {
       id: 'hati-hati-di-jalan-tulus',
       title: 'Hati-Hati di Jalan',
       artist: 'Tulus',
