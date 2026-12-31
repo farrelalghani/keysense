@@ -85,101 +85,102 @@ export const SONGS: Song[] = [
       keySignature: 'Bb Major',
       bpm: 72,
       description:
-        'Bagian balada ikonik Freddie Mercury di kunci asli Bb Mayor (A#3–B4, halus tanpa lompatan ekstrem) — dari "Mama, just killed a man" hingga "Carry on, carry on".',
+        'Bagian balada ikonik Freddie Mercury di kunci asli Bb Mayor (rentang 1 oktaf A#3–A#4) — dari "Mama, just killed a man" hingga "Carry on, carry on".',
     },
     [
-      // "Ma-ma, just killed a man"
+      // "Ma-ma, just killed a man" (Bb -> Gm)
       { notes: 'D4', dur: 1.5 },
+      { notes: 'D4', dur: 1.5, restAfter: 0.5 },
+      { notes: 'A#3', dur: 0.5 },
+      { notes: 'C4', dur: 0.5 },
+      { notes: 'D4', dur: 0.5 },
+      { notes: 'D4', dur: 2, restAfter: 0.5 },
+
+      // "Put a gun a-gainst his head" (Gm -> Cm)
+      { notes: 'D4', dur: 0.5 },
       { notes: 'D4', dur: 0.5 },
       { notes: 'D#4', dur: 0.5 },
       { notes: 'F4', dur: 1 },
       { notes: 'D#4', dur: 0.5 },
       { notes: 'D4', dur: 0.5 },
-      { notes: 'C4', dur: 1.5 },
+      { notes: 'C4', dur: 2, restAfter: 0.5 },
 
-      // "Put a gun a-gainst his head"
+      // "Pulled my trig-ger, now he's dead" (Cm -> F7)
       { notes: 'C4', dur: 0.5 },
       { notes: 'D4', dur: 0.5 },
       { notes: 'D#4', dur: 0.5 },
       { notes: 'F4', dur: 1 },
       { notes: 'D#4', dur: 0.5 },
       { notes: 'D4', dur: 0.5 },
-      { notes: 'C4', dur: 1.5 },
+      { notes: 'C4', dur: 2, restAfter: 0.5 },
 
-      // "Pulled my trig-ger, now he's dead"
-      { notes: 'D4', dur: 0.5 },
-      { notes: 'D4', dur: 0.5 },
+      // "Ma-ma, life had just be-gun" (Bb -> Gm)
+      { notes: 'D4', dur: 1.5 },
+      { notes: 'D4', dur: 1.5, restAfter: 0.5 },
       { notes: 'D4', dur: 0.5 },
       { notes: 'F4', dur: 0.5 },
       { notes: 'A4', dur: 1 },
       { notes: 'G4', dur: 0.5 },
-      { notes: 'G4', dur: 1.5 },
+      { notes: 'G4', dur: 2, restAfter: 0.5 },
 
-      // "Ma-ma, life had just be-gun"
-      { notes: 'G4', dur: 1.5 },
+      // "But now I've gone and thrown it all a-way" (Cm -> F7)
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'A#4', dur: 0.5 },
+      { notes: 'A#4', dur: 0.5 },
       { notes: 'A#4', dur: 0.5 },
       { notes: 'A#4', dur: 0.5 },
       { notes: 'A#4', dur: 0.5 },
       { notes: 'G4', dur: 0.5 },
-      { notes: 'A#4', dur: 1.5 },
-
-      // "But now I've gone and thrown it all a-way"
-      { notes: 'G4', dur: 0.5 },
-      { notes: 'F4', dur: 0.5 },
       { notes: 'D#4', dur: 0.5 },
       { notes: 'D4', dur: 0.5 },
-      { notes: 'C4', dur: 1 },
-      { notes: 'G4', dur: 0.5 },
-      { notes: 'G4', dur: 0.5 },
-      { notes: 'F4', dur: 0.5 },
-      { notes: 'G4', dur: 0.5 },
-      { notes: 'G#4', dur: 0.5 },
-      { notes: 'G4', dur: 2 },
+      { notes: 'C4', dur: 2, restAfter: 0.5 },
 
-      // "Ma-ma, ooo-ooo-ooh..."
+      // "Ma-ma, ooo-oo-oo-ooh..." (Eb -> Bb/D -> Cm -> Fm)
       { notes: 'G4', dur: 1.5 },
-      { notes: 'G4', dur: 0.5 },
+      { notes: 'G4', dur: 1 },
       { notes: 'G#4', dur: 1 },
-      { notes: 'G4', dur: 0.5 },
-      { notes: 'F4', dur: 0.5 },
-      { notes: 'D#4', dur: 1.5 },
+      { notes: 'G4', dur: 0.75 },
+      { notes: 'F4', dur: 0.75 },
+      { notes: 'D#4', dur: 2, restAfter: 0.5 },
 
       // "Did-n't mean to make you cry"
-      { notes: 'A#4', dur: 0.5 },
-      { notes: 'A#4', dur: 0.5 },
+      { notes: 'A#3', dur: 0.5 },
+      { notes: 'A#3', dur: 0.5 },
+      { notes: 'F4', dur: 0.75 },
       { notes: 'F4', dur: 0.5 },
-      { notes: 'F4', dur: 0.5 },
+      { notes: 'G4', dur: 0.75 },
       { notes: 'G4', dur: 0.5 },
-      { notes: 'G4', dur: 1.5 },
+      { notes: 'G4', dur: 1.5, restAfter: 0.5 },
 
       // "If I'm not back a-gain this time to-mor-row"
       { notes: 'G#4', dur: 0.5 },
       { notes: 'G#4', dur: 0.5 },
       { notes: 'A#4', dur: 0.5 },
       { notes: 'G#4', dur: 0.5 },
-      { notes: 'G4', dur: 1 },
+      { notes: 'G4', dur: 0.75 },
+      { notes: 'G4', dur: 0.75 },
       { notes: 'F4', dur: 0.5 },
       { notes: 'G4', dur: 0.5 },
       { notes: 'A#4', dur: 0.5 },
       { notes: 'F4', dur: 0.5 },
       { notes: 'G4', dur: 0.5 },
-      { notes: 'D#4', dur: 1.5 },
+      { notes: 'D#4', dur: 1.5, restAfter: 0.5 },
 
       // "Car-ry on, car-ry on, as if no-thing real-ly mat-ters"
-      { notes: 'A#4', dur: 0.5 },
-      { notes: 'A#4', dur: 0.5 },
-      { notes: 'B4', dur: 1 },
-      { notes: 'A#4', dur: 0.5 },
-      { notes: 'G#4', dur: 0.5 },
-      { notes: 'G4', dur: 1 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'G#4', dur: 1.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'G4', dur: 0.5 },
+      { notes: 'G#4', dur: 1.5 },
+      { notes: 'F4', dur: 0.5 },
       { notes: 'F4', dur: 0.5 },
       { notes: 'D#4', dur: 0.5 },
       { notes: 'D4', dur: 0.5 },
       { notes: 'C4', dur: 0.5 },
-      { notes: 'D4', dur: 0.5 },
-      { notes: 'D#4', dur: 0.5 },
-      { notes: 'D4', dur: 1 },
-      { notes: 'A#3', dur: 3 },
+      { notes: 'C4', dur: 0.5 },
+      { notes: 'A#3', dur: 0.75 },
+      { notes: 'A#3', dur: 2.5 },
     ]
   ),
 
