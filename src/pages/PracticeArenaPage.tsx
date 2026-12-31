@@ -55,6 +55,7 @@ export const PracticeArenaPage: React.FC = () => {
   const [mode, setMode] = useState<PracticeMode>('wait_mode');
   const [tempoScale, setTempoScale] = useState<number>(1);
   const [guideSound, setGuideSound] = useState<boolean>(false); // Off by default to prevent echo loop
+  const [volume, setVolume] = useState<number>(() => pianoSynth.getVolume());
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [hasStarted, setHasStarted] = useState<boolean>(false);
   const [micStatus, setMicStatus] = useState<MicStatus>(pitchDetector.getStatus());
@@ -114,7 +115,7 @@ export const PracticeArenaPage: React.FC = () => {
       },
       onGuideTrigger: (note) => {
         if (guideSoundRef.current) {
-          pianoSynth.playChord(note.midi, note.durationSec, 0.55);
+          pianoSynth.playChord(note.midi, note.durationSec, 0.85);
         }
       },
       onComplete: (sessionRes) => {
@@ -274,7 +275,7 @@ export const PracticeArenaPage: React.FC = () => {
 
   // Virtual Piano manual click / computer keyboard input (plays synth + feeds engine!)
   const handleManualKeyPress = useCallback((midi: number) => {
-    pianoSynth.playNote(midi, 0.75, 0.7);
+    pianoSynth.playNote(midi, 0.85, 0.95);
     activeManualKeysRef.current.add(midi);
 
     const engine = engineRef.current;
@@ -431,6 +432,31 @@ export const PracticeArenaPage: React.FC = () => {
                 </>
               )}
             </button>
+
+            {/* Piano Volume Slider (0% - 150% Boost) */}
+            <div
+              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-800 bg-slate-900 px-2.5 py-1.5"
+              title="Volume Suara Piano (hingga 150% Boost)"
+            >
+              <Volume2 className="h-3.5 w-3.5 shrink-0 text-sky-400" />
+              <input
+                type="range"
+                min={0}
+                max={150}
+                step={5}
+                value={Math.round(volume * 100)}
+                onChange={(e) => {
+                  const next = Number(e.target.value) / 100;
+                  setVolume(next);
+                  pianoSynth.setVolume(next);
+                }}
+                aria-label="Volume Piano"
+                className="h-1.5 w-16 cursor-pointer accent-sky-400 sm:w-20"
+              />
+              <span className="w-8 text-right font-mono text-[10px] font-semibold text-slate-300">
+                {Math.round(volume * 100)}%
+              </span>
+            </div>
 
             {/* Mic Toggle */}
             <button
